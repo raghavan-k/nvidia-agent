@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "NVIDIA Integration Agents",
+    "slug": "nvidia-integration-agents",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0a0a0a"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.nvidia.integrationagents"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0a0a0a"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.nvidia.integrationagents"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "description": "React Native Expo SDK 54 starter for integrating NVIDIA AI Agents and NIM inference"
+  }
+}
